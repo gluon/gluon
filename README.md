@@ -1,16 +1,14 @@
 # Julien Bayle
 
-Sound artist and research engineer based in Marseille.
-I build bridges between audio and visual runtimes: Max, Ableton Live, TouchDesigner, openFrameworks, VCV Rack, RNBO.
+Sound artist and research engineer, Marseille.
+I build generative audiovisual systems, and the tools that connect audio and visual runtimes: Max, Ableton Live, TouchDesigner, openFrameworks, VCV Rack, RNBO.
 
-Research engineer in image and sound software engineering at [PRISM](https://www.prism.cnrs.fr) (CNRS, Aix-Marseille Université), on the lab's immersive platform.
+## Background
 
-## Two practices
-
-**[Julien Bayle](https://julienbayle.net)**: art practice, audiovisual performance and installation.
-
-**[Structure Void](https://structure-void.com)**: open-source tools, training and consulting.
-Ableton Certified Trainer · Max Certified Trainer.
+- **Art**: [sound art, installation and live performance](https://julienbayle.net) since 2010. Shown at Scopitone, Elektra, MIRA, Cynetart, ACT Festival (Asia Culture Center commission), Museum of Modern Art Buenos Aires, Nouveau Musée National de Monaco. Residency at EMS Stockholm. Releases on ELLI Records and Bordille Records.
+- **Research**: research engineer in image and sound software engineering at [PRISM](https://www.prism.cnrs.fr) (UMR 7061, CNRS / Aix-Marseille Université), on the lab's immersive platform.
+- **Teaching**: Ableton Certified Trainer and Max Certified Trainer. Training and consulting through [Structure Void](https://structure-void.com) since 2020. Guest teacher at ESADMM (2014-2016), workshops at HEAD Genève, ESMAD and FH St. Pölten.
+- **Writing**: [The Art of Max for Live](https://leanpub.com/max-for-live-en) (2025, EN/FR) and *C Programming for Arduino* (Packt).
 
 ## Tools
 
