@@ -22,7 +22,7 @@ Lines I wrote, per language, across my GitHub repositories and the PRISM GitLab:
 |---|---|
 | **Ableton Link Audio** | [Void-LinkAudio](https://github.com/gluon/Void-LinkAudio), Link Audio across Max, TouchDesigner, VCV Rack, openFrameworks and Live 12.4+<br>[ofxAbletonLinkAudio](https://github.com/gluon/ofxAbletonLinkAudio), openFrameworks addon |
 | **Max** | [void-max](https://github.com/gluon/void-max), Max/MSP/Jitter externals<br>[void.sharedMemory](https://github.com/gluon/void.sharedMemory), shared memory contract across environments<br>[Max Objects Network](https://structure-void.com/max-objects-network/), interactive 3D graph of the Max ecosystem |
-| **Ableton Live** | [AbletonLive12_MIDIRemoteScripts](https://github.com/gluon/AbletonLive12_MIDIRemoteScripts), Live 12 MIDI Remote Scripts |
+| **Ableton Live** | [LiveOSCQuery](https://github.com/gluon/LiveOSCQuery), everything in a Live set over OSC and OSCQuery, with an app for a tablet or a phone served by the script ([page](https://structure-void.com/tools/liveoscquery/))<br>[AbletonLive12_MIDIRemoteScripts](https://github.com/gluon/AbletonLive12_MIDIRemoteScripts), Live 12 MIDI Remote Scripts |
 | **OSCQuery** | [OSCQuery Inspector](https://github.com/gluon/oscq-inspector), OSCQuery browser and editor with presets, projects and a live peers map, for macOS (signed and notarised), Windows and Linux<br>[libossia](https://github.com/ossia/libossia), contributions to its OSCQuery implementation |
 
 ## Latest releases
