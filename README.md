@@ -30,11 +30,11 @@ Lines I wrote, per language, across my GitHub repositories and the PRISM GitLab:
 <!-- releases:start -->
 | Project | Release | Date |
 |---|---|---|
+| [ossia-processing](https://github.com/gluon/ossia-processing) | [v0.1.1](https://github.com/gluon/ossia-processing/releases/tag/v0.1.1) | 2026-12-29 |
 | [blender-oscquery](https://github.com/gluon/blender-oscquery) | [v0.1.0](https://github.com/gluon/blender-oscquery/releases/tag/v0.1.0) | 2026-12-28 |
 | [LiveOSCQuery](https://github.com/gluon/LiveOSCQuery) | [v0.4.1](https://github.com/gluon/LiveOSCQuery/releases/tag/v0.4.1) | 2026-12-28 |
 | [oscq-inspector](https://github.com/gluon/oscq-inspector) | [v0.7.2](https://github.com/gluon/oscq-inspector/releases/tag/v0.7.2) | 2026-12-24 |
 | [Void-LinkAudio](https://github.com/gluon/Void-LinkAudio) | [v0.3.0](https://github.com/gluon/Void-LinkAudio/releases/tag/v0.3.0) | 2026-05-15 |
-| [bob-for-max](https://github.com/gluon/bob-for-max) | [v1.0.1](https://github.com/gluon/bob-for-max/releases/tag/v1.0.1) | 2026-03-14 |
 <!-- releases:end -->
 
 ## Elsewhere
